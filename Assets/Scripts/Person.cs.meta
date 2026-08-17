@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1b957fd137f00a14badb3c2099f4a887
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - infectedMaterial: {fileID: 2100000, guid: 3240387abff034c7caf03c4ddfdea7bc, type: 2}
+  - recoveredMaterial: {fileID: 2100000, guid: faf0cc80d563c44a2883b0f7d2d88ab4, type: 2}
+  - susceptibleMaterial: {fileID: 2100000, guid: effdb0f1ce0ae4d3aae6b57bce8ee4d0, type: 2}
+  - manager: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
