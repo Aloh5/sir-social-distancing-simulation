@@ -1,9 +1,8 @@
 # Agent-Based SIR Simulation in Unity
 
-This project is an agent-based susceptible-infected-recovered (SIR) simulation
-created for an eighth-grade science fair. It explores how disease spread changes
-when agents adjust a behavioral-distance variable in response to the infected
-fraction of the population.
+This project is an agent-based susceptible-infected-recovered (SIR) simulation.
+It explores how disease spread changes when agents adjust a behavioral-distance 
+variable in response to the infected fraction of the population.
 
 The project is a visual stochastic simulation, not the standard deterministic
 SIR differential-equation model. It is intended for education and experimentation,
