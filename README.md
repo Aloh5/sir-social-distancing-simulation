@@ -95,6 +95,6 @@ reproduction from the cleaned project.
 
 ## License
 
-No license has been selected yet. A public GitHub repository can be viewed without
-a license, but other people do not automatically receive permission to reuse the
-work. Add a license before inviting reuse or contributions.
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
